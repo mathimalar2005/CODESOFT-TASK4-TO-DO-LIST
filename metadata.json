@@ -1,0 +1,5 @@
+{
+  "name": "QuestLog RPG Task Manager",
+  "description": "A retro-inspired terminal task manager with a Quest Log aesthetic, featuring animated typewriter messages, ASCII art borders, and a built-in C++ code generator for the classic terminal version.",
+  "requestFramePermissions": []
+}
